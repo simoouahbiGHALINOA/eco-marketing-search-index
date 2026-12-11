@@ -1,0 +1,8 @@
+{
+  "algorithm": "aes-256-gcm",
+  "repository": "eco-marketing-search-index",
+  "iv": "aT9wnHZUsmxHV9Qq",
+  "authTag": "-Cv_H-VU1ZVvuDPHWDFE6A",
+  "ciphertext": "bGzsN--Z5rTqK2jP_1005gDuDbetQUJVp65V5jdjXoBmTvKFHQO_EGGxBjYlXXurVyIZ2kLWKQhpvDRVHF3YwZZ6GeCELDNDoS0UlTwyFPCLGX5RrLH9j9E038RPENU_GTCmKBI9yctf-q4zFpu1x8oik6Mp3e-eShYRhLJ08zkzIbSgzJJl9hrdRGa7o2fAti0XsV52HahUQm-2AYFYqCZxejm2_Bm5rTJmyJKadtwv2AejEVDj1bJX3tA7vrIk5r-q2UMBzNMsh8pNHQbVs49aRI-A0T9uvpbW3QYXAJ08Kg0Tr5UytOo22retXWJclXLnUkdTbFqJ7b6jDguX9XvjlZK-f6VKZzLhxu6N7pa3L8omzWM981LELdw4q6iwWregRPjZmqZvgqQ2PPuYG4GFCR1pnTxBjaeTHQlPO7uOZePiHKq_CE7bLUtMxVPWNR0xKMKgp0xZ8XLDzxWyuYi7jZXFBvJbeXZtkLL-eTIzwIzxPA7c4KUeD0zTL4M9YSLru0UI6kE6HsT61qxd1s322787xAwuDrPKVa7QKgmg19G5SDFOTCBwHzEsrmJb3AQkqJpB_KveK1R-xyJ3XmZXAbiEU6-0Nb-dn1BftMoWiBLVeKeMY4ek_Oekl-s2QDeS4QhkjzXETnlsVqC-BburVisha5wbb8vU0h5Vo5f6wKNgkj__X3mqZ9tFr-bc2mH_uzB8eRX8A_314xx8bonUsEK4MALfhmwLtrvhyaiiWAYYJ8_RkS6EeYfrAnEWTKiQiA",
+  "encryptedAt": "2026-12-11T09:52:12.929Z"
+}
